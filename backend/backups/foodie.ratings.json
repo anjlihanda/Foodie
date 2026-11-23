@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "6aedb0946f48f0fd88e4bf67"
+  },
+  "customer": {
+    "$oid": "6ae9e9226ccf192d7dfe10d3"
+  },
+  "food": {
+    "$oid": "6aeac93dfe0e5cde391dafef"
+  },
+  "order": {
+    "$oid": "6aedafba6f48f0fd88e4bef8"
+  },
+  "stars": 5,
+  "comment": "very good food",
+  "createdAt": {
+    "$date": "2026-11-06T10:48:52.136Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-06T10:48:52.136Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6afa994bf36746636323df4d"
+  },
+  "customer": {
+    "$oid": "6ae81566fa20f004715011bd"
+  },
+  "food": {
+    "$oid": "6aeac7d7fe0e5cde391daf1e"
+  },
+  "order": {
+    "$oid": "6afa9740f36746636323dcf4"
+  },
+  "stars": 5,
+  "comment": "delcious food",
+  "createdAt": {
+    "$date": "2026-11-16T05:48:59.339Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-16T05:48:59.339Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6afa995bf36746636323df4f"
+  },
+  "customer": {
+    "$oid": "6ae81566fa20f004715011bd"
+  },
+  "food": {
+    "$oid": "6aeac7d7fe0e5cde391daf0e"
+  },
+  "order": {
+    "$oid": "6af958f67730c466dcb764f4"
+  },
+  "stars": 4,
+  "comment": "very nice",
+  "createdAt": {
+    "$date": "2026-11-16T05:49:15.827Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-16T05:49:15.827Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "6aed5d6ab83deebc8cbe0b51"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "title": "Weekend Special",
+  "description": "Get 20% discount on your order",
+  "couponCode": "FOOD20",
+  "discountPercentage": 20,
+  "minimumOrderAmount": 200,
+  "expiryDate": {
+    "$date": "2026-11-15T04:53:00.000Z"
+  },
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-11-06T04:54:02.694Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-06T04:54:02.694Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6afa9475f36746636323dc35"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "title": "weekend speacil",
+  "description": "enjoy the offer",
+  "couponCode": "FOOD30",
+  "discountPercentage": 20,
+  "minimumOrderAmount": 350,
+  "expiryDate": {
+    "$date": "2026-11-23T05:27:00.000Z"
+  },
+  "isActive": true,
+  "createdAt": {
+    "$date": "2026-11-16T05:28:21.231Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-16T05:28:21.231Z"
+  },
+  "__v": 0
+}]

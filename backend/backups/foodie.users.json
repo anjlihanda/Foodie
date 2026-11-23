@@ -1,0 +1,107 @@
+[{
+  "_id": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "anjli",
+  "email": "anjlihanda959@gmail.com",
+  "password": "$2b$12$CVg2/2oxD2jQHy4RFVpvMeVy8yoG1t5rEs0of1MN36X9bsFV2z1aS",
+  "role": "restaurantAdmin",
+  "createdAt": {
+    "$date": "2026-10-26T11:54:42.478Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-26T11:54:42.478Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae074275b843942cbb5c880"
+  },
+  "name": "anu",
+  "email": "reetkamboj@gmail.com",
+  "password": "$2b$12$7A7Xz0wKJsnODFUn4A.WZeHyAA3pjU2g9B2SdXUTkY93OnoCNxfOu",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-10-27T09:51:35.947Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-27T09:51:35.947Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae81566fa20f004715011bd"
+  },
+  "name": "sahil",
+  "email": "sahil@gmail.com",
+  "password": "$2b$10$LQZ6Tt0zTACA3PxF1MQ50.6lZpG5ZpTUa.ulfB56X.rAP8dbHqsH.",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-11-02T04:45:26.213Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-16T05:28:58.989Z"
+  },
+  "__v": 0,
+  "favourites": [
+    {
+      "$oid": "6ae9dc310b90d035ae0e1cc4"
+    },
+    {
+      "$oid": "6aead102fe0e5cde391db496"
+    },
+    {
+      "$oid": "6aeac93dfe0e5cde391dafef"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6ae9e9226ccf192d7dfe10d3"
+  },
+  "name": "siya",
+  "email": "siya@gmail.com",
+  "password": "$2b$10$Nfm5HZlnMyf9bM0ODmibcOuY8ToXoZf20GKGzTtsh2gd7ogNmZaMm",
+  "phone": "9041605697",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-11-03T14:01:06.392Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-11T05:45:22.191Z"
+  },
+  "__v": 0,
+  "deliveryPartnerStatus": "pending",
+  "favourites": [
+    {
+      "$oid": "6ae9dcea0b90d035ae0e1d2f"
+    },
+    {
+      "$oid": "6ae9dcea0b90d035ae0e1d2e"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af2fff55eced0d735fe633f"
+  },
+  "name": "sahil",
+  "email": "sahil12@gmail.com",
+  "password": "$2b$10$G6PZbo7nvyCbKSELejoBr.CthIVlOfkxIfAO4h6FqwTijZWP0GZlG",
+  "phone": "9872305697",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-11-10T11:28:53.914Z"
+  },
+  "updatedAt": {
+    "$date": "2026-11-16T04:53:27.699Z"
+  },
+  "__v": 0,
+  "favourites": [
+    {
+      "$oid": "6aead102fe0e5cde391db496"
+    }
+  ]
+}]

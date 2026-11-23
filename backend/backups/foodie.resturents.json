@@ -1,0 +1,19 @@
+[{
+  "_id": {
+    "$oid": "6af44885fa0d83cc67748cb4"
+  },
+  "owner": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-11-11T10:50:45.909Z"
+  },
+  "latitude": 30.34407615798467,
+  "longitude": 76.39908536218967,
+  "restaurantAddress": "bollar kalan",
+  "restaurantName": "foodie",
+  "updatedAt": {
+    "$date": "2026-11-23T04:56:12.517Z"
+  }
+}]

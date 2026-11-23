@@ -1,0 +1,1672 @@
+[{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de96b"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Burger",
+  "__v": 0,
+  "category": "Burger",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+  "price": 59,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de96c"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cheese Burger",
+  "__v": 0,
+  "category": "Burger",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de970"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Margherita Pizza",
+  "__v": 0,
+  "category": "Pizza",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+  "price": 149,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de97c"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cheese Sandwich",
+  "__v": 0,
+  "category": "Sandwich",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=80",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de978"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Penne Pasta",
+  "__v": 0,
+  "category": "Pasta",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?auto=format&fit=crop&w=800&q=80",
+  "price": 169,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de971"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Farmhouse Pizza",
+  "__v": 0,
+  "category": "Pizza",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+  "price": 229,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de97b"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Sandwich",
+  "__v": 0,
+  "category": "Sandwich",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+  "price": 69,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de97d"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Grilled Sandwich",
+  "__v": 0,
+  "category": "Sandwich",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de972"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cheese Burst Pizza",
+  "__v": 0,
+  "category": "Pizza",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+  "price": 249,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de976"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "White Sauce Pasta",
+  "__v": 0,
+  "category": "Pasta",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80",
+  "price": 159,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de980"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Momos",
+  "__v": 0,
+  "category": "Momos",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de981"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Fried Momos",
+  "__v": 0,
+  "category": "Momos",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de982"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Tandoori Momos",
+  "__v": 0,
+  "category": "Momos",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de990"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Hakka Noodles",
+  "__v": 0,
+  "category": "Noodles",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de98f"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Mumbai Pav Bhaji",
+  "__v": 0,
+  "category": "Indian",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=800&q=80",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de996"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Classic Maggi",
+  "__v": 0,
+  "category": "Maggi",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
+  "price": 49,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de997"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cheese Maggi",
+  "__v": 0,
+  "category": "Maggi",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de99d"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Aloo Paratha",
+  "__v": 0,
+  "category": "Indian",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+  "price": 49,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de99e"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Dal Makhani",
+  "__v": 0,
+  "category": "Indian",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80",
+  "price": 149,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de99f"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Biryani",
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9a2"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Jeera Rice",
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9a7"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Matar Paneer",
+  "__v": 0,
+  "category": "Paneer",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80",
+  "price": 169,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9a9"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Shahi Paneer",
+  "__v": 0,
+  "category": "Paneer",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=800&q=80",
+  "price": 189,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9aa"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Kadai Paneer",
+  "__v": 0,
+  "category": "Paneer",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80",
+  "price": 199,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9b2"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Nuggets",
+  "__v": 0,
+  "category": "Snacks",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9af"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "French Fries",
+  "__v": 0,
+  "category": "Snacks",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+  "price": 59,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9b0"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Peri Peri Fries",
+  "__v": 0,
+  "category": "Snacks",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9b7"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Red Velvet Cake",
+  "__v": 0,
+  "category": "Cake",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=800&q=80",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9b5"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Chocolate Cake",
+  "__v": 0,
+  "category": "Cake",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9b6"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Black Forest Cake",
+  "__v": 0,
+  "category": "Cake",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9c8"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Orange Juice",
+  "__v": 0,
+  "category": "Juice",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=800&q=80",
+  "price": 69,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9801b0b90d035ae0de9c9"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "choklate",
+  "__v": 0,
+  "category": "Juice",
+  "createdAt": {
+    "$date": "2026-11-03T06:32:58.105Z"
+  },
+  "image": "https://images.unsplash.com/photo-1543255006-d6395b6f1171?auto=format&fit=crop&w=800&q=80",
+  "price": 69,
+  "updatedAt": {
+    "$date": "2026-11-04T06:23:19.402Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cc4"
+  },
+  "name": "Aloo Tikki Burger",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Burger",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cc5"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Red Sauce Pasta",
+  "__v": 0,
+  "category": "Pasta",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80",
+  "price": 149,
+  "updatedAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cc8"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Paneer Biryani",
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+  "price": 159,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cc9"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Veg Fried Rice",
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cca"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Paneer Butter Masala",
+  "__v": 0,
+  "category": "Paneer",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80",
+  "price": 199,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1ccb"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cheese Garlic Bread",
+  "__v": 0,
+  "category": "Snacks",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cce"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Chocolate Brownie",
+  "__v": 0,
+  "category": "Dessert",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1ccc"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Crispy Corn",
+  "__v": 0,
+  "category": "Snacks",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd0"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Chocolate Pudding",
+  "__v": 0,
+  "category": "Dessert",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd1"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Gulab Jamun",
+  "__v": 0,
+  "category": "Dessert",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80",
+  "price": 59,
+  "updatedAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1ccf"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cheesecake",
+  "__v": 0,
+  "category": "Dessert",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd2"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Rasmalai",
+  "__v": 0,
+  "category": "Dessert",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd3"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Cold Coffee",
+  "__v": 0,
+  "category": "Drinks",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd4"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Lemon Soda",
+  "__v": 0,
+  "category": "Drinks",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80",
+  "price": 49,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd5"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Oreo Shake",
+  "__v": 0,
+  "category": "Shakes",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cda"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Vanilla Cake",
+  "__v": 0,
+  "category": "Cake",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=80",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd7"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "KitKat Shake",
+  "__v": 0,
+  "category": "Shakes",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dc310b90d035ae0e1cd6"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Chocolate Shake",
+  "__v": 0,
+  "category": "Shakes",
+  "createdAt": {
+    "$date": "2026-11-03T13:05:53.602Z"
+  },
+  "image": "https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&fit=crop&w=800&q=80",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d2e"
+  },
+  "name": "Double Patty Burger",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Burger",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1568901346375-23c9450c58cd",
+  "price": 139,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d2f"
+  },
+  "name": "Paneer Pizza",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Pizza",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1513104890138-7c749659a591",
+  "price": 199,
+  "updatedAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d33"
+  },
+  "name": "Veg Alfredo Pasta",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Pasta",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1473093295043-cdd812d0e601",
+  "price": 189,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d34"
+  },
+  "name": "Club Sandwich",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Sandwich",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1528735602780-2552fd46c7af",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d35"
+  },
+  "name": "Paneer Sandwich",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Sandwich",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1528735602780-2552fd46c7af",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d37"
+  },
+  "name": "Cheese Momos",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Momos",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1563245372-f21724e3856d",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d36"
+  },
+  "name": "Paneer Momos",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Momos",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1563245372-f21724e3856d",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d39"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Crispy Spring Rolls",
+  "__v": 0,
+  "category": "SpringRoll",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1573080496219-bb080dd4f877",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d38"
+  },
+  "name": "Chilli Momos",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Momos",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1563245372-f21724e3856d",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d3b"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "sabji roti",
+  "__v": 0,
+  "category": "roti",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1546833999-b9f581a1996d",
+  "price": 100,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d44"
+  },
+  "name": "Schezwan Rice",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1633945274405-b6c8069047b0",
+  "price": 129,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d47"
+  },
+  "name": "Paneer Lababdar",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Paneer",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.419Z"
+  },
+  "image": "photo-1631452180519-c014fe946bc7",
+  "price": 199,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d4a"
+  },
+  "name": "Chocolate Fudge",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Chocolate",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  },
+  "image": "photo-1606313564200-e75d5e30476c",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d4d"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Chocolate Lava Cake",
+  "__v": 0,
+  "category": "Chocolate",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  },
+  "image": "photo-1606313564200-e75d5e30476c",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d50"
+  },
+  "name": "Brownie",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Dessert",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  },
+  "image": "photo-1578985545062-69928b1d9587",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d53"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Coca Cola",
+  "__v": 0,
+  "category": "ColdDrink",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  },
+  "image": "photo-1544145945-f90425340c7e",
+  "price": 40,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6ae9dcea0b90d035ae0e1d5a"
+  },
+  "name": "Iced Coffee",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Drinks",
+  "createdAt": {
+    "$date": "2026-11-03T13:08:57.420Z"
+  },
+  "image": "photo-1461023058943-07fcbe16d735",
+  "price": 79,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf0c"
+  },
+  "name": "Corn Pizza",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Pizza",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1513104890138-7c749659a591",
+  "price": 179,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf0d"
+  },
+  "name": "Veg Supreme Pizza",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Pizza",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1513104890138-7c749659a591",
+  "price": 259,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf0e"
+  },
+  "name": "Veg Spring Rolls",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "SpringRoll",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1573080496219-bb080dd4f877",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf12"
+  },
+  "name": "Masla panir",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "roti",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1546833999-b9f581a1996d",
+  "price": 149,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf14"
+  },
+  "name": "Punjabi Chole Plate",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "CholeBhature",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1626132647523-66f5bf380027",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf19"
+  },
+  "name": "Masala Dosa",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Indian",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1626132647523-66f5bf380027",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf1a"
+  },
+  "name": "Fried Rice",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1633945274405-b6c8069047b0",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf1b"
+  },
+  "name": "Lemon Rice",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Rice",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1633945274405-b6c8069047b0",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf1c"
+  },
+  "name": "smosa",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "smosa",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1601050690597-df0568f70950",
+  "price": 15,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf1e"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Mix Veg",
+  "__v": 0,
+  "category": "Sabzi",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1585937421612-70a008356fbe",
+  "price": 139,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf1f"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Dum Aloo",
+  "__v": 0,
+  "category": "Sabzi",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1585937421612-70a008356fbe",
+  "price": 149,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf21"
+  },
+  "name": "Butterscotch Cake",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Cake",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1578985545062-69928b1d9587",
+  "price": 119,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf22"
+  },
+  "name": "Pineapple Cake",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Cake",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1578985545062-69928b1d9587",
+  "price": 109,
+  "updatedAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf23"
+  },
+  "name": "Chocolate Cupcake",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Chocolate",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1606313564200-e75d5e30476c",
+  "price": 69,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf24"
+  },
+  "name": "Mango Ice Cream",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "IceCream",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1563805042-7684c019e1cb",
+  "price": 59,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf28"
+  },
+  "name": "Orange Drink",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "ColdDrink",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1544145945-f90425340c7e",
+  "price": 60,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf29"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Mango Shake",
+  "__v": 0,
+  "category": "Shakes",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1572490122747-3968b75cc699",
+  "price": 99,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf2a"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Hot Chocolate",
+  "__v": 0,
+  "category": "Drinks",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1461023058943-07fcbe16d735",
+  "price": 89,
+  "updatedAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac7d7fe0e5cde391daf2b"
+  },
+  "name": "Lemon Iced Tea",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Drinks",
+  "createdAt": {
+    "$date": "2026-11-04T05:51:19.671Z"
+  },
+  "image": "photo-1461023058943-07fcbe16d735",
+  "price": 69,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aeac93dfe0e5cde391dafef"
+  },
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "name": "Mushroom Masala",
+  "__v": 0,
+  "category": "Sabzi",
+  "createdAt": {
+    "$date": "2026-11-04T05:57:18.044Z"
+  },
+  "image": "photo-1585937421612-70a008356fbe",
+  "price": 169,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6aead102fe0e5cde391db496"
+  },
+  "name": "choklate Juice",
+  "restaurant": {
+    "$oid": "6adf3f8248e7d4f3dcba7f93"
+  },
+  "__v": 0,
+  "category": "Juice",
+  "createdAt": {
+    "$date": "2026-11-04T06:30:26.608Z"
+  },
+  "image": "photo-1613478223719-2ab802602423",
+  "price": 69,
+  "updatedAt": {
+    "$date": "2026-11-04T09:53:36.135Z"
+  }
+}]
