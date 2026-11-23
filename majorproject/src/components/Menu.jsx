@@ -50,7 +50,7 @@ const Menu = ({ search = "", setSearch }) => {
     fetchFoods();
   }, []);
 
-  // FETCH SAVED FAVOURITES FROM DATABASE
+  // FETCH SAVED FAVOURITES
   useEffect(() => {
     const fetchFavourites = async () => {
       const token = localStorage.getItem("foodieToken");
@@ -170,56 +170,55 @@ const Menu = ({ search = "", setSearch }) => {
     }, 1500);
   };
 
+  // ADD / REMOVE FAVOURITE
+  const toggleFavourite = async (foodId) => {
+    const token = localStorage.getItem("foodieToken");
 
- // ADD / REMOVE FAVOURITE IN DATABASE + NOTIFICATION
-const toggleFavourite = async (foodId) => {
-  const token = localStorage.getItem("foodieToken");
-
-  if (!token) {
-    alert("Please login as a customer to save favourite foods.");
-    return;
-  }
-
-  const alreadyFavourite = favourites.includes(foodId);
-
-  try {
-    const response = await fetch(
-      `${API}/favourites/${foodId}`,
-      {
-        method: alreadyFavourite ? "DELETE" : "POST",
-        headers: {
-          Authorization: `Bearer ${token}`,
-        },
-      }
-    );
-
-    const data = await response.json();
-
-    if (!response.ok) {
-      throw new Error(data.message || "Favourite update failed");
+    if (!token) {
+      alert("Please login as a customer to save favourite foods.");
+      return;
     }
 
-    setFavourites((prev) =>
-      alreadyFavourite
-        ? prev.filter((id) => id !== foodId)
-        : [...prev, foodId]
-    );
+    const alreadyFavourite = favourites.includes(foodId);
 
-    setCartMessage(
-      alreadyFavourite
-        ? "Food removed from your favourite list!"
-        : "Food added to your favourite list!"
-    );
+    try {
+      const response = await fetch(
+        `${API}/favourites/${foodId}`,
+        {
+          method: alreadyFavourite ? "DELETE" : "POST",
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        }
+      );
 
-    setTimeout(() => {
-      setCartMessage("");
-    }, 2500);
+      const data = await response.json();
 
-  } catch (error) {
-    console.error("Favourite Error:", error);
-    alert(error.message || "Unable to update favourite. Please try again.");
-  }
-};
+      if (!response.ok) {
+        throw new Error(data.message || "Favourite update failed");
+      }
+
+      setFavourites((prev) =>
+        alreadyFavourite
+          ? prev.filter((id) => id !== foodId)
+          : [...prev, foodId]
+      );
+
+      setCartMessage(
+        alreadyFavourite
+          ? "Food removed from your favourite list!"
+          : "Food added to your favourite list!"
+      );
+
+      setTimeout(() => {
+        setCartMessage("");
+      }, 2500);
+
+    } catch (error) {
+      console.error("Favourite Error:", error);
+      alert(error.message || "Unable to update favourite. Please try again.");
+    }
+  };
 
   // CATEGORIES
   const allCategories = [
@@ -257,31 +256,32 @@ const toggleFavourite = async (foodId) => {
   return (
     <section
       id="menu"
-      className="bg-[#FAF8F2] py-20 px-5 md:px-10"
+      className="w-full bg-[#FAF8F2] py-14 sm:py-16 lg:py-20 px-3 sm:px-5 md:px-8 lg:px-10 overflow-hidden"
     >
       {/* SUCCESS MESSAGE */}
       {cartMessage && (
-        <div className="fixed top-20 right-5 z-50 bg-green-600 text-white px-5 py-3 rounded-xl shadow-lg">
+        <div className="fixed top-20 left-3 right-3 sm:left-auto sm:right-5 sm:max-w-sm z-50 bg-green-600 text-white px-4 sm:px-5 py-3 rounded-xl shadow-lg text-sm sm:text-base text-center sm:text-left">
           ✓ {cartMessage}
         </div>
       )}
 
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto w-full min-w-0">
+
         {/* MENU HEADING */}
-        <div className="text-center mb-12">
-          <p className="text-[#E3432E] font-semibold text-xs tracking-[0.3em] uppercase">
+        <div className="text-center mb-9 sm:mb-12">
+          <p className="text-[#E3432E] font-semibold text-xs sm:text-sm tracking-[0.2em] sm:tracking-[0.3em] uppercase">
             • Fresh & Delicious
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-[#2D3028] mt-3">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#2D3028] mt-3">
             Our Food <span className="text-[#E3432E]">Menu</span>
           </h2>
 
-          <p className="text-[#77766F] mt-4">
+          <p className="text-sm sm:text-base text-[#77766F] mt-4">
             Delicious food, amazing taste, delivered to your door!
           </p>
 
-          <p className="text-[#E3432E] font-semibold mt-4">
+          <p className="text-[#E3432E] font-semibold mt-4 text-sm sm:text-base">
             Explore All {foods.length} Items
           </p>
 
@@ -289,7 +289,7 @@ const toggleFavourite = async (foodId) => {
         </div>
 
         {/* SEARCH */}
-        <div className="max-w-xl mx-auto mt-8 mb-10">
+        <div className="w-full max-w-xl mx-auto mt-8 mb-9 sm:mb-10">
           <input
             type="text"
             placeholder="Search burgers, pizza, momos..."
@@ -297,7 +297,7 @@ const toggleFavourite = async (foodId) => {
             onChange={(e) =>
               setSearch && setSearch(e.target.value)
             }
-            className="w-full px-5 py-4 rounded-2xl border border-[#EAE5DA] bg-white text-[#2D3028] focus:outline-none focus:border-[#E3432E] focus:ring-2 focus:ring-[#E3432E]/20 shadow-sm"
+            className="w-full min-w-0 px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl border border-[#EAE5DA] bg-white text-sm sm:text-base text-[#2D3028] focus:outline-none focus:border-[#E3432E] focus:ring-2 focus:ring-[#E3432E]/20 shadow-sm"
           />
         </div>
 
@@ -310,8 +310,8 @@ const toggleFavourite = async (foodId) => {
 
         {/* ERROR */}
         {!loading && error && (
-          <div className="text-center py-10">
-            <p className="text-red-600 font-semibold">
+          <div className="text-center py-10 px-3">
+            <p className="text-red-600 font-semibold text-sm sm:text-base">
               {error}
             </p>
 
@@ -326,16 +326,16 @@ const toggleFavourite = async (foodId) => {
 
         {/* CATEGORY CIRCLES */}
         {!loading && !error && (
-          <div className="mb-14">
-            <h2 className="text-2xl font-bold text-[#2D3028] mb-2">
+          <div className="mb-10 sm:mb-14">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#2D3028] mb-2">
               Explore our menu
             </h2>
 
-            <p className="text-sm text-[#77766F] mb-7">
+            <p className="text-xs sm:text-sm text-[#77766F] mb-5 sm:mb-7">
               Choose your favourite food category
             </p>
 
-            <div className="flex justify-center gap-8 md:gap-16 overflow-x-auto pb-5">
+            <div className="flex justify-start sm:justify-center gap-5 sm:gap-8 md:gap-12 lg:gap-16 overflow-x-auto pb-5 px-1">
               {categories.map((category) => {
                 const categoryFood = foods.find((food) =>
                   category === "All"
@@ -348,9 +348,13 @@ const toggleFavourite = async (foodId) => {
                   <div
                     key={category}
                     onClick={() => setSelectedCategory(category)}
-                    className="flex flex-col items-center cursor-pointer group"
+                    className="flex flex-col items-center cursor-pointer group shrink-0"
                   >
-                    <div className="w-28 h-28 md:w-32 md:h-32 rounded-full overflow-hidden border-0 shadow-md group-hover:scale-105 transition-all duration-300">
+                    <div className={`w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 rounded-full overflow-hidden shadow-md transition-all duration-300 ${
+                      selectedCategory === category
+                        ? "ring-4 ring-[#E3432E] ring-offset-2"
+                        : "group-hover:scale-105"
+                    }`}>
                       <img
                         src={
                           categoryFood
@@ -363,7 +367,7 @@ const toggleFavourite = async (foodId) => {
                     </div>
 
                     <p
-                      className={`text-sm font-semibold mt-3 text-center ${
+                      className={`text-xs sm:text-sm font-semibold mt-3 text-center ${
                         selectedCategory === category
                           ? "text-[#E3432E]"
                           : "text-[#444]"
@@ -376,18 +380,18 @@ const toggleFavourite = async (foodId) => {
               })}
             </div>
 
-            <div className="border-b border-[#EAE5DA] mt-5" />
+            <div className="border-b border-[#EAE5DA] mt-3 sm:mt-5" />
           </div>
         )}
 
         {/* FOOD CARDS */}
         {!loading && !error && (
           <div>
-            <h2 className="text-2xl font-bold text-[#2D3028] mb-7">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#2D3028] mb-5 sm:mb-7">
               Top dishes near you
             </h2>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-7">
+            <div className="grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5 lg:gap-7">
               {filteredFoods.length > 0 ? (
                 filteredFoods.map((food) => {
                   const rating = ratings[food._id] || {
@@ -400,7 +404,7 @@ const toggleFavourite = async (foodId) => {
                   return (
                     <div
                       key={food._id}
-                      className="group bg-white rounded-3xl overflow-hidden border border-[#EAE5DA] shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                      className="min-w-0 group bg-white rounded-2xl sm:rounded-3xl overflow-hidden border border-[#EAE5DA] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                     >
                       {/* FOOD IMAGE */}
                       <div className="relative overflow-hidden">
@@ -412,14 +416,14 @@ const toggleFavourite = async (foodId) => {
                             e.currentTarget.src =
                               "https://placehold.co/600x400/fff0df/9a3412?text=Food+Image";
                           }}
-                          className="w-full h-52 object-cover group-hover:scale-110 transition-transform duration-500"
+                          className="w-full h-48 sm:h-52 md:h-56 object-cover group-hover:scale-105 transition-transform duration-500"
                         />
 
-                        {/* FAVOURITE HEART */}
+                        {/* FAVOURITE */}
                         <button
                           type="button"
                           onClick={() => toggleFavourite(food._id)}
-                          className="absolute top-3 right-3 w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center text-2xl hover:scale-110 transition-all"
+                          className="absolute top-3 right-3 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white shadow-md flex items-center justify-center text-2xl hover:scale-110 transition-all"
                           aria-label={
                             isFavourite
                               ? "Remove from favourites"
@@ -439,18 +443,18 @@ const toggleFavourite = async (foodId) => {
                       </div>
 
                       {/* FOOD DETAILS */}
-                      <div className="p-5">
+                      <div className="p-4 sm:p-5">
                         <span className="inline-block text-xs font-semibold text-[#E3432E] bg-[#FAF0E8] px-3 py-1.5 rounded-full">
                           {food.category}
                         </span>
 
-                        <h3 className="text-lg font-bold text-[#2D3028] mt-3">
+                        <h3 className="text-base sm:text-lg font-bold text-[#2D3028] mt-3 ">
                           {food.name}
                         </h3>
 
                         {/* RATINGS */}
-                        <div className="flex items-center gap-2 mt-2">
-                          <span className="text-yellow-500 tracking-wider">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mt-2">
+                          <span className="text-yellow-500 tracking-wider text-sm sm:text-base">
                             {"★".repeat(
                               Math.round(rating.averageRating)
                             )}
@@ -459,7 +463,7 @@ const toggleFavourite = async (foodId) => {
                             )}
                           </span>
 
-                          <span className="text-sm font-semibold text-[#2D3028]">
+                          <span className="text-xs sm:text-sm font-semibold text-[#2D3028]">
                             {rating.totalRatings > 0
                               ? rating.averageRating.toFixed(1)
                               : "New"}
@@ -470,14 +474,14 @@ const toggleFavourite = async (foodId) => {
                           </span>
                         </div>
 
-                        <div className="flex justify-between items-center mt-5 gap-2">
-                          <span className="text-2xl font-bold text-[#E3432E]">
+                        <div className="flex flex-wrap justify-between items-center mt-5 gap-3">
+                          <span className="text-xl sm:text-2xl font-bold text-[#E3432E]">
                             ₹{food.price}
                           </span>
 
                           <button
                             onClick={() => handleAddToCart(food)}
-                            className="bg-[#E3432E] text-white px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#C93422] active:scale-95 transition-all"
+                            className="bg-[#E3432E] text-white px-3 sm:px-4 py-2.5 rounded-xl font-semibold text-xs sm:text-sm hover:bg-[#C93422] active:scale-95 transition-all"
                           >
                             Add to Cart +
                           </button>
@@ -487,12 +491,12 @@ const toggleFavourite = async (foodId) => {
                   );
                 })
               ) : (
-                <div className="col-span-full text-center py-12">
-                  <h3 className="text-2xl font-bold text-[#2D3028]">
+                <div className="col-span-full text-center py-12 px-3">
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#2D3028]">
                     No Food Items Available
                   </h3>
 
-                  <p className="text-[#77766F] mt-3">
+                  <p className="text-sm sm:text-base text-[#77766F] mt-3">
                     Restaurant Admin needs to add food items first.
                   </p>
                 </div>
@@ -502,11 +506,12 @@ const toggleFavourite = async (foodId) => {
         )}
 
         {/* FOOTER */}
-        <div className="text-center mt-16">
+        <div className="text-center mt-12 sm:mt-16">
           <p className="text-[#77766F] text-sm">
             Made for food lovers
           </p>
         </div>
+
       </div>
     </section>
   );

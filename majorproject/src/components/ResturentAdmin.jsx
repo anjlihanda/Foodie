@@ -229,30 +229,30 @@ function RestaurantAdmin() {
   };
 
   return (
-    <section className="min-h-screen bg-[#FAF8F2] pt-28 pb-10 px-5">
+    <section className="min-h-screen bg-[#FAF8F2] pt-24 sm:pt-28 lg:pt-32 pb-8 sm:pb-10 px-3 sm:px-5 md:px-8 lg:px-10">
 
       {/* DELIVERED NOTIFICATION */}
       {notification && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 w-[90%] max-w-md bg-green-600 text-white px-5 py-4 rounded-xl shadow-lg text-center font-semibold z-50">
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 w-[92%] sm:w-[90%] max-w-md bg-green-600 text-white px-4 sm:px-5 py-3 sm:py-4 rounded-xl shadow-lg text-center text-sm sm:text-base font-semibold z-50">
           ✓ {notification}
         </div>
       )}
 
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto min-w-0">
 
         {/* PAGE HEADING */}
-        <div className="mb-6">
-          <h1 className="text-3xl md:text-4xl font-bold text-[#2D3028]">
+        <div className="mb-5 sm:mb-6">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#2D3028]">
             Restaurant Orders
           </h1>
 
-          <p className="text-[#77766F] mt-2">
+          <p className="text-sm sm:text-base text-[#77766F] mt-2">
             Manage customer orders and deliveries.
           </p>
         </div>
 
         {/* SUMMARY CARDS */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+        <div className="grid grid-cols-1 min-[480px]:grid-cols-3 gap-3 mb-6">
 
           <div className="bg-white rounded-xl p-4 border border-[#EAE5DA] shadow-sm">
             <p className="text-xs sm:text-sm text-[#77766F]">
@@ -283,9 +283,9 @@ function RestaurantAdmin() {
         </div>
 
         {/* ORDER HEADING */}
-        <div className="flex justify-between items-center gap-3 mb-4 flex-wrap">
+        <div className="flex flex-col min-[480px]:flex-row min-[480px]:justify-between min-[480px]:items-center gap-3 mb-4">
           <div>
-            <h2 className="text-xl font-bold text-[#2D3028]">
+            <h2 className="text-lg sm:text-xl font-bold text-[#2D3028]">
               Recent Orders
             </h2>
 
@@ -296,7 +296,7 @@ function RestaurantAdmin() {
 
           <button
             onClick={fetchOrders}
-            className="bg-[#E3432E] text-white px-5 py-2 rounded-xl text-sm font-semibold hover:bg-[#c93422]"
+            className="w-full min-[480px]:w-auto bg-[#E3432E] text-white px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-[#c93422]"
           >
             Refresh Orders
           </button>
@@ -304,12 +304,12 @@ function RestaurantAdmin() {
 
         {/* ORDER LIST */}
         {loading ? (
-          <p className="text-center py-12 text-[#77766F]">
+          <p className="text-center py-12 text-sm sm:text-base text-[#77766F]">
             Loading orders...
           </p>
         ) : visibleOrders.length === 0 ? (
-          <div className="bg-white rounded-2xl p-8 text-center border border-[#EAE5DA]">
-            <h2 className="text-xl font-bold text-[#2D3028]">
+          <div className="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-8 text-center border border-[#EAE5DA]">
+            <h2 className="text-lg sm:text-xl font-bold text-[#2D3028]">
               No Active Orders
             </h2>
 
@@ -318,7 +318,7 @@ function RestaurantAdmin() {
             </p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-4">
 
             {visibleOrders.map((order, index) => {
               const customer =
@@ -335,17 +335,17 @@ function RestaurantAdmin() {
               return (
                 <div
                   key={order._id}
-                  className="bg-white rounded-xl border border-[#EAE5DA] p-3 shadow-sm"
+                  className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-3 sm:p-4 md:p-5 shadow-sm min-w-0"
                 >
 
                   {/* ORDER HEADER */}
-                  <div className="flex justify-between items-center gap-2">
-                    <div>
-                      <h2 className="text-base font-bold text-[#2D3028]">
+                  <div className="flex justify-between items-start gap-2">
+                    <div className="min-w-0">
+                      <h2 className="text-base sm:text-lg font-bold text-[#2D3028]">
                         Order #{index + 1}
                       </h2>
 
-                      <p className="text-[11px] text-[#77766F] mt-0.5">
+                      <p className="text-[11px] sm:text-xs text-[#77766F] mt-0.5">
                         {order.createdAt
                           ? new Date(order.createdAt).toLocaleString()
                           : "Date not available"}
@@ -353,7 +353,7 @@ function RestaurantAdmin() {
                     </div>
 
                     <span
-                      className={`px-2.5 py-1 rounded-full text-[11px] font-semibold ${getStatusStyle(
+                      className={`px-2.5 py-1 rounded-full text-[10px] sm:text-xs font-semibold shrink-0 ${getStatusStyle(
                         order.status
                       )}`}
                     >
@@ -361,29 +361,29 @@ function RestaurantAdmin() {
                     </span>
                   </div>
 
-                  <hr className="my-2 border-[#EAE5DA]" />
+                  <hr className="my-3 border-[#EAE5DA]" />
 
                   {/* CUSTOMER DETAILS */}
-                  <h3 className="font-bold text-xs text-[#2D3028] mb-1.5">
+                  <h3 className="font-bold text-xs sm:text-sm text-[#2D3028] mb-2">
                     Customer Details
                   </h3>
 
-                  <div className="space-y-1 text-[11px]">
-                    <p className="text-[#77766F]">
+                  <div className="space-y-1.5 text-xs sm:text-sm min-w-0">
+                    <p className="text-[#77766F] ">
                       Name:
                       <span className="font-semibold text-[#2D3028] ml-2">
                         {customer.name || "Not available"}
                       </span>
                     </p>
 
-                    <p className="text-[#77766F]">
+                    <p className="text-[#77766F] ">
                       Phone:
                       <span className="font-semibold text-[#2D3028] ml-2">
                         {order.phone || "Not available"}
                       </span>
                     </p>
 
-                    <p className="text-[#77766F]">
+                    <p className="text-[#77766F] ">
                       Email:
                       <span className="font-semibold text-[#2D3028] ml-2">
                         {customer.email || "Not available"}
@@ -392,33 +392,33 @@ function RestaurantAdmin() {
                   </div>
 
                   {/* DELIVERY ADDRESS */}
-                  <div className="mt-2 bg-[#FAF8F2] p-2 rounded-lg">
-                    <h3 className="font-bold text-xs text-[#2D3028] mb-0.5">
+                  <div className="mt-3 bg-[#FAF8F2] p-3 rounded-lg min-w-0">
+                    <h3 className="font-bold text-xs sm:text-sm text-[#2D3028] mb-1">
                       Delivery Address
                     </h3>
 
-                    <p className="text-[11px] text-[#77766F]">
+                    <p className="text-xs sm:text-sm text-[#77766F] ">
                       {order.deliveryAddress || "Address not available"}
                     </p>
                   </div>
 
                   {/* ORDERED ITEMS */}
-                  <div className="mt-2">
-                    <h3 className="font-bold text-xs text-[#2D3028] mb-1.5">
+                  <div className="mt-3 min-w-0">
+                    <h3 className="font-bold text-xs sm:text-sm text-[#2D3028] mb-2">
                       Ordered Items
                     </h3>
 
-                    <div className="space-y-1">
+                    <div className="space-y-2">
                       {order.items?.map((item, i) => (
                         <div
                           key={i}
-                          className="flex justify-between items-center gap-2 text-[11px]"
+                          className="flex justify-between items-start gap-3 text-xs sm:text-sm min-w-0"
                         >
-                          <span className="text-[#2D3028]">
+                          <span className="text-[#2D3028] min-w-0 ">
                             {item.foodName} × {item.quantity}
                           </span>
 
-                          <span className="font-semibold text-[#2D3028]">
+                          <span className="font-semibold text-[#2D3028] shrink-0">
                             ₹
                             {Number(item.price || 0) *
                               Number(item.quantity || 0)}
@@ -428,42 +428,42 @@ function RestaurantAdmin() {
                     </div>
                   </div>
 
-                  <hr className="my-2 border-[#EAE5DA]" />
+                  <hr className="my-3 border-[#EAE5DA]" />
 
                   {/* TOTAL AMOUNT */}
-                  <div className="flex justify-between items-center">
-                    <span className="font-bold text-xs text-[#2D3028]">
+                  <div className="flex justify-between items-center gap-2">
+                    <span className="font-bold text-xs sm:text-sm text-[#2D3028]">
                       Total Amount
                     </span>
 
-                    <span className="text-lg font-bold text-[#E3432E]">
+                    <span className="text-lg sm:text-xl font-bold text-[#E3432E] shrink-0">
                       ₹{getTotalAmount(order)}
                     </span>
                   </div>
 
                   {/* PAYMENT DETAILS */}
-                  <div className="mt-2 bg-[#FAF8F2] p-2 rounded-lg">
-                    <h3 className="font-bold text-xs text-[#2D3028] mb-2">
+                  <div className="mt-3 bg-[#FAF8F2] p-3 rounded-lg">
+                    <h3 className="font-bold text-xs sm:text-sm text-[#2D3028] mb-2">
                       Payment Details
                     </h3>
 
-                    <div className="flex justify-between items-center gap-2 text-[11px]">
+                    <div className="flex justify-between items-start gap-2 text-xs sm:text-sm">
                       <span className="text-[#77766F]">
                         Payment Method
                       </span>
 
-                      <span className="font-semibold text-[#2D3028]">
+                      <span className="font-semibold text-[#2D3028] text-right ">
                         {getPaymentMethod(order)}
                       </span>
                     </div>
 
-                    <div className="flex justify-between items-center gap-2 text-[11px] mt-2">
+                    <div className="flex justify-between items-center gap-2 text-xs sm:text-sm mt-2">
                       <span className="text-[#77766F]">
                         Payment Status
                       </span>
 
                       <span
-                        className={`px-2.5 py-1 rounded-full font-semibold ${getPaymentStyle(
+                        className={`px-2.5 py-1 rounded-full text-[10px] sm:text-xs font-semibold shrink-0 ${getPaymentStyle(
                           order
                         )}`}
                       >
@@ -474,13 +474,13 @@ function RestaurantAdmin() {
 
                   {/* ACCEPT / REJECT */}
                   {isPending && (
-                    <div className="flex gap-2 mt-3">
+                    <div className="flex flex-col min-[420px]:flex-row gap-2 mt-3">
                       <button
                         disabled={updatingId === order._id}
                         onClick={() =>
                           updateStatus(order._id, "Accepted")
                         }
-                        className="flex-1 bg-green-600 text-white py-2 rounded-lg text-xs font-semibold hover:bg-green-700 disabled:opacity-50"
+                        className="flex-1 bg-green-600 text-white py-2.5 rounded-lg text-xs sm:text-sm font-semibold hover:bg-green-700 disabled:opacity-50"
                       >
                         {updatingId === order._id
                           ? "Updating..."
@@ -492,7 +492,7 @@ function RestaurantAdmin() {
                         onClick={() =>
                           updateStatus(order._id, "Rejected")
                         }
-                        className="flex-1 bg-red-600 text-white py-2 rounded-lg text-xs font-semibold hover:bg-red-700 disabled:opacity-50"
+                        className="flex-1 bg-red-600 text-white py-2.5 rounded-lg text-xs sm:text-sm font-semibold hover:bg-red-700 disabled:opacity-50"
                       >
                         Reject Order
                       </button>
@@ -501,12 +501,12 @@ function RestaurantAdmin() {
 
                   {/* DELIVERY MANAGEMENT */}
                   {nextStatus && (
-                    <div className="mt-3 bg-[#FAF8F2] p-2 rounded-lg">
-                      <h3 className="font-bold text-xs text-[#2D3028] mb-1.5">
+                    <div className="mt-3 bg-[#FAF8F2] p-3 rounded-lg">
+                      <h3 className="font-bold text-xs sm:text-sm text-[#2D3028] mb-2">
                         Delivery Management
                       </h3>
 
-                      <p className="text-[11px] text-[#77766F] mb-2">
+                      <p className="text-xs sm:text-sm text-[#77766F] mb-2">
                         Current Status: {order.status}
                       </p>
 
@@ -515,7 +515,7 @@ function RestaurantAdmin() {
                         onClick={() =>
                           updateStatus(order._id, nextStatus.status)
                         }
-                        className={`w-full text-white py-2 rounded-lg text-xs font-semibold disabled:opacity-50 ${nextStatus.color}`}
+                        className={`w-full text-white py-2.5 rounded-lg text-xs sm:text-sm font-semibold disabled:opacity-50 ${nextStatus.color}`}
                       >
                         {updatingId === order._id
                           ? "Updating..."
@@ -526,7 +526,7 @@ function RestaurantAdmin() {
 
                   {/* DELIVERED MESSAGE */}
                   {order.status === "Delivered" && (
-                    <div className="mt-3 bg-blue-50 text-blue-700 p-2 rounded-lg text-xs font-semibold text-center">
+                    <div className="mt-3 bg-blue-50 text-blue-700 p-3 rounded-lg text-xs sm:text-sm font-semibold text-center">
                       Order Successfully Delivered!
                     </div>
                   )}
@@ -539,10 +539,10 @@ function RestaurantAdmin() {
 
         {/* VIEW MORE / VIEW LESS */}
         {!loading && totalOrders > 2 && (
-          <div className="flex justify-center mt-7">
+          <div className="flex justify-center mt-6 sm:mt-7">
             <button
               onClick={() => setShowAllOrders(!showAllOrders)}
-              className="bg-[#E3432E] text-white px-8 py-3 rounded-xl font-semibold text-sm hover:bg-[#c93422] shadow-sm"
+              className="w-full sm:w-auto bg-[#E3432E] text-white px-6 sm:px-8 py-3 rounded-xl font-semibold text-sm hover:bg-[#c93422] shadow-sm"
             >
               {showAllOrders
                 ? "View Less"
@@ -552,12 +552,12 @@ function RestaurantAdmin() {
         )}
 
         {/* RESTAURANT LOCATION */}
-        <div className="mt-10">
+        <div className="mt-8 sm:mt-10 min-w-0">
           <RestaurantLocation />
         </div>
 
         {/* OFFER MANAGEMENT */}
-        <div className="mt-10">
+        <div className="mt-8 sm:mt-10 min-w-0">
           <OfferManagement />
         </div>
 

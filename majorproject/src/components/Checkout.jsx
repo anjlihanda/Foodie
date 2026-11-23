@@ -35,7 +35,6 @@ function Checkout() {
   const [address, setAddress] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // Payment Method
   const [paymentMethod, setPaymentMethod] = useState("COD");
 
   // Customer GPS
@@ -192,7 +191,6 @@ function Checkout() {
       throw new Error("Unable to load Razorpay. Please try again.");
     }
 
-    // Create Razorpay Order
     const res = await fetch(`${API}/payments/create-order`, {
       method: "POST",
       headers: {
@@ -228,7 +226,6 @@ function Checkout() {
 
       handler: async function (response) {
         try {
-          // Verify Payment on Backend
           const verifyRes = await fetch(`${API}/payments/verify`, {
             method: "POST",
             headers: {
@@ -341,14 +338,15 @@ function Checkout() {
   };
 
   return (
-    <section className="min-h-screen bg-[#FAF8F2] pt-32 px-5 pb-16">
-      <div className="max-w-xl mx-auto bg-white p-8 rounded-2xl border border-[#EAE5DA] shadow-sm">
+    <section className="w-full min-h-screen bg-[#FAF8F2] pt-28 sm:pt-32 px-3 sm:px-5 md:px-8 pb-12 sm:pb-16 overflow-hidden">
 
-        <h1 className="text-3xl font-bold text-[#2D3028] mb-6">
+      <div className="w-full max-w-xl mx-auto bg-white p-4 sm:p-6 md:p-8 rounded-2xl border border-[#EAE5DA] shadow-sm">
+
+        <h1 className="text-2xl sm:text-3xl font-bold text-[#2D3028] mb-6">
           Checkout
         </h1>
 
-        <form onSubmit={placeOrder}>
+        <form onSubmit={placeOrder} className="w-full">
 
           {/* Customer Name */}
           <input
@@ -356,7 +354,7 @@ function Checkout() {
             value={user.name || ""}
             readOnly
             placeholder="Full Name"
-            className="w-full p-3 border border-[#EAE5DA] rounded-xl mb-4 outline-none"
+            className="w-full min-w-0 p-3 text-sm sm:text-base border border-[#EAE5DA] rounded-xl mb-4 outline-none"
           />
 
           {/* Customer Email */}
@@ -365,7 +363,7 @@ function Checkout() {
             value={user.email || ""}
             readOnly
             placeholder="Email"
-            className="w-full p-3 border border-[#EAE5DA] rounded-xl mb-4 outline-none"
+            className="w-full min-w-0 p-3 text-sm sm:text-base border border-[#EAE5DA] rounded-xl mb-4 outline-none"
           />
 
           {/* Phone Number */}
@@ -380,7 +378,7 @@ function Checkout() {
             placeholder="Mobile Number"
             maxLength={10}
             required
-            className="w-full p-3 border border-[#EAE5DA] rounded-xl mb-4 outline-none focus:border-[#E3432E]"
+            className="w-full min-w-0 p-3 text-sm sm:text-base border border-[#EAE5DA] rounded-xl mb-4 outline-none focus:border-[#E3432E]"
           />
 
           {/* Delivery Address */}
@@ -390,16 +388,17 @@ function Checkout() {
             placeholder="Enter Delivery Address"
             required
             rows="3"
-            className="w-full p-3 border border-[#EAE5DA] rounded-xl mb-3 outline-none focus:border-[#E3432E] resize-none"
+            className="w-full min-w-0 p-3 text-sm sm:text-base border border-[#EAE5DA] rounded-xl mb-3 outline-none focus:border-[#E3432E] resize-none"
           />
 
           {/* Customer GPS Button */}
           <div className="mb-5">
+
             <button
               type="button"
               onClick={getCurrentLocation}
               disabled={gettingLocation}
-              className="w-full bg-green-600 hover:bg-green-700 disabled:opacity-60 text-white p-3 rounded-xl font-semibold transition"
+              className="w-full bg-green-600 hover:bg-green-700 disabled:opacity-60 text-white p-3 rounded-xl text-sm sm:text-base font-semibold transition"
             >
               {gettingLocation
                 ? "Detecting Location..."
@@ -407,13 +406,13 @@ function Checkout() {
             </button>
 
             {locationMessage && (
-              <p className="text-sm text-center text-[#77766F] mt-2">
+              <p className="text-xs sm:text-sm text-center text-[#77766F] mt-2">
                 {locationMessage}
               </p>
             )}
 
             {latitude !== "" && longitude !== "" && (
-              <div className="bg-[#FAF8F2] rounded-xl p-3 mt-3 text-sm text-[#2D3028]">
+              <div className="bg-[#FAF8F2] rounded-xl p-3 mt-3 text-xs sm:text-sm text-[#2D3028] ">
                 <p className="font-semibold text-green-700 mb-1">
                   Customer GPS Location Detected
                 </p>
@@ -421,12 +420,13 @@ function Checkout() {
                 <p>Longitude: {longitude}</p>
               </div>
             )}
+
           </div>
 
           {/* Offers Checkbox */}
-          <div className="border border-[#EAE5DA] rounded-xl p-4 mb-5">
+          <div className="border border-[#EAE5DA] rounded-xl p-3 sm:p-4 mb-5">
 
-            <label className="flex items-center gap-3 cursor-pointer">
+            <label className="flex items-start sm:items-center gap-3 cursor-pointer">
               <input
                 type="checkbox"
                 checked={showOffers}
@@ -434,10 +434,10 @@ function Checkout() {
                   setShowOffers(e.target.checked);
                   setSelectedOffer("");
                 }}
-                className="w-4 h-4 accent-[#E3432E]"
+                className="w-4 h-4 mt-1 sm:mt-0 accent-[#E3432E] shrink-0"
               />
 
-              <span className="font-semibold text-[#2D3028]">
+              <span className="text-sm sm:text-base font-semibold text-[#2D3028]">
                 Use Offers / Apply Coupon
               </span>
             </label>
@@ -455,7 +455,7 @@ function Checkout() {
                     onChange={(e) =>
                       setSelectedOffer(e.target.value)
                     }
-                    className="w-full p-3 border border-[#EAE5DA] rounded-xl outline-none focus:border-[#E3432E]"
+                    className="w-full min-w-0 p-3 text-sm sm:text-base border border-[#EAE5DA] rounded-xl outline-none focus:border-[#E3432E]"
                   >
                     <option value="">Select an offer</option>
 
@@ -471,39 +471,40 @@ function Checkout() {
                 )}
 
                 {selectedOfferData && (
-                  <div className="mt-3 bg-[#FAF8F2] rounded-xl p-3">
+                  <div className="mt-3 bg-[#FAF8F2] rounded-xl p-3 sm:p-4 ">
 
-                    <p className="font-semibold text-[#2D3028]">
+                    <p className="font-semibold text-sm sm:text-base text-[#2D3028]">
                       {selectedOfferData.title}
                     </p>
 
-                    <p className="text-sm text-[#77766F] mt-1">
+                    <p className="text-xs sm:text-sm text-[#77766F] mt-1">
                       {selectedOfferData.description}
                     </p>
 
-                    <p className="text-sm mt-2">
+                    <p className="text-xs sm:text-sm mt-2">
                       Coupon Code:{" "}
                       <span className="font-bold text-[#E3432E]">
                         {selectedOfferData.couponCode}
                       </span>
                     </p>
 
-                    <p className="text-sm text-[#77766F] mt-1">
+                    <p className="text-xs sm:text-sm text-[#77766F] mt-1">
                       Minimum Order: ₹{minimumAmount}
                     </p>
 
                     {!isOfferValid && (
-                      <p className="text-sm text-red-600 mt-2">
+                      <p className="text-xs sm:text-sm text-red-600 mt-2">
                         Add ₹{(minimumAmount - subtotal).toFixed(2)} more
                         to use this offer.
                       </p>
                     )}
 
                     {isOfferValid && (
-                      <p className="text-sm text-green-700 mt-2 font-semibold">
+                      <p className="text-xs sm:text-sm text-green-700 mt-2 font-semibold">
                         Offer applied successfully!
                       </p>
                     )}
+
                   </div>
                 )}
               </div>
@@ -513,79 +514,87 @@ function Checkout() {
           {/* Price Details */}
           <div className="border-t border-[#EAE5DA] pt-4 mb-5 space-y-3">
 
-            <div className="flex justify-between text-[#77766F]">
+            <div className="flex justify-between text-sm sm:text-base text-[#77766F] gap-3">
               <span>Subtotal</span>
               <span>₹{subtotal.toFixed(2)}</span>
             </div>
 
             {discount > 0 && (
-              <div className="flex justify-between text-green-700">
+              <div className="flex justify-between text-sm sm:text-base text-green-700 gap-3">
                 <span>Discount</span>
                 <span>- ₹{discount.toFixed(2)}</span>
               </div>
             )}
 
-            <div className="flex justify-between text-xl font-bold text-[#2D3028]">
+            <div className="flex justify-between text-lg sm:text-xl font-bold text-[#2D3028] gap-3">
               <span>Total</span>
               <span>₹{finalTotal.toFixed(2)}</span>
             </div>
+
           </div>
 
           {/* Payment Method */}
-          <div className="border border-[#EAE5DA] rounded-xl p-4 mb-5">
+          <div className="border border-[#EAE5DA] rounded-xl p-3 sm:p-4 mb-5">
 
-            <h2 className="font-bold text-lg text-[#2D3028] mb-3">
+            <h2 className="font-bold text-base sm:text-lg text-[#2D3028] mb-3">
               Select Payment Method
             </h2>
 
             {/* Cash on Delivery */}
-            <label className="flex items-center gap-3 p-3 border border-[#EAE5DA] rounded-xl mb-3 cursor-pointer hover:border-[#E3432E]">
+            <label className="flex items-start gap-3 p-3 border border-[#EAE5DA] rounded-xl mb-3 cursor-pointer hover:border-[#E3432E]">
+
               <input
                 type="radio"
                 name="paymentMethod"
                 value="COD"
                 checked={paymentMethod === "COD"}
                 onChange={() => setPaymentMethod("COD")}
-                className="accent-[#E3432E] w-4 h-4"
+                className="accent-[#E3432E] w-4 h-4 mt-1 shrink-0"
               />
 
               <div>
-                <p className="font-semibold text-[#2D3028]">
+                <p className="text-sm sm:text-base font-semibold text-[#2D3028]">
                   Cash on Delivery
                 </p>
-                <p className="text-sm text-[#77766F]">
+
+                <p className="text-xs sm:text-sm text-[#77766F]">
                   Pay cash when your order arrives.
                 </p>
               </div>
+
             </label>
 
             {/* Online Payment */}
-            <label className="flex items-center gap-3 p-3 border border-[#EAE5DA] rounded-xl cursor-pointer hover:border-[#E3432E]">
+            <label className="flex items-start gap-3 p-3 border border-[#EAE5DA] rounded-xl cursor-pointer hover:border-[#E3432E]">
+
               <input
                 type="radio"
                 name="paymentMethod"
                 value="Online"
                 checked={paymentMethod === "Online"}
                 onChange={() => setPaymentMethod("Online")}
-                className="accent-[#E3432E] w-4 h-4"
+                className="accent-[#E3432E] w-4 h-4 mt-1 shrink-0"
               />
 
               <div>
-                <p className="font-semibold text-[#2D3028]">
+                <p className="text-sm sm:text-base font-semibold text-[#2D3028]">
                   Online Payment
                 </p>
-                <p className="text-sm text-[#77766F]">
+
+                <p className="text-xs sm:text-sm text-[#77766F]">
                   Pay using Razorpay Test Checkout.
                 </p>
               </div>
+
             </label>
+
           </div>
 
           {/* Place Order Button */}
           <button
             type="submit"
             disabled={!cart.length || loading}
-            className="w-full bg-[#E3432E] hover:bg-[#c93422] disabled:opacity-60 text-white p-3 rounded-xl font-semibold transition"
+            className="w-full bg-[#E3432E] hover:bg-[#c93422] disabled:opacity-60 text-white p-3 rounded-xl text-sm sm:text-base font-semibold transition"
           >
             {loading
               ? "Please Wait..."

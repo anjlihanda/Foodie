@@ -81,62 +81,71 @@ function RestaurantLocation() {
     }
   };
 
+  const inputClass =
+    "w-full min-w-0 border border-[#EAE5DA] rounded-xl p-3 text-sm sm:text-base outline-none focus:border-[#E3432E]";
+
   return (
-    <div className="bg-white border border-[#EAE5DA] rounded-2xl p-5 shadow-sm mt-6">
-      <h2 className="text-xl font-bold text-[#2D3028]">
+    <div className="bg-white border border-[#EAE5DA] rounded-xl sm:rounded-2xl p-3 sm:p-5 md:p-6 shadow-sm mt-6 min-w-0">
+
+      <h2 className="text-lg sm:text-xl font-bold text-[#2D3028]">
         Restaurant Location
       </h2>
 
-      <p className="text-sm text-[#77766F] mt-1 mb-4">
+      <p className="text-xs sm:text-sm text-[#77766F] mt-1 mb-4">
         Save your restaurant's current GPS location for delivery tracking.
       </p>
 
       <form onSubmit={saveLocation} className="space-y-3">
+
         <input
           type="text"
           placeholder="Restaurant Name"
           value={restaurantName}
           onChange={(e) => setRestaurantName(e.target.value)}
-          className="w-full border border-[#EAE5DA] rounded-xl p-3 outline-none"
+          className={inputClass}
         />
 
         <textarea
           placeholder="Restaurant Address"
           value={restaurantAddress}
           onChange={(e) => setRestaurantAddress(e.target.value)}
-          className="w-full border border-[#EAE5DA] rounded-xl p-3 outline-none"
-          rows="2"
+          className={`${inputClass} resize-y`}
+          rows="3"
         />
 
         <button
           type="button"
           onClick={getCurrentLocation}
-          className="w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-700"
+          className="w-full bg-green-600 text-white py-3 px-3 rounded-xl text-sm sm:text-base font-semibold hover:bg-green-700"
         >
           Get Current GPS Location
         </button>
 
         {latitude !== "" && longitude !== "" && (
-          <p className="text-xs text-[#77766F]">
-            Latitude: {latitude}
-            <br />
-            Longitude: {longitude}
-          </p>
+          <div className="bg-[#FAF8F2] rounded-xl p-3 min-w-0">
+            <p className="text-xs sm:text-sm text-[#77766F] break-all">
+              Latitude: {latitude}
+            </p>
+            <p className="text-xs sm:text-sm text-[#77766F] break-all mt-1">
+              Longitude: {longitude}
+            </p>
+          </div>
         )}
 
         <button
           type="submit"
           disabled={saving}
-          className="w-full bg-[#E3432E] text-white py-3 rounded-xl font-semibold hover:bg-[#c93422] disabled:opacity-50"
+          className="w-full bg-[#E3432E] text-white py-3 px-3 rounded-xl text-sm sm:text-base font-semibold hover:bg-[#c93422] disabled:opacity-50"
         >
           {saving ? "Saving..." : "Save Restaurant Location"}
         </button>
 
         {message && (
-          <p className="text-sm text-center text-[#2D3028]">
+          <p className="text-xs sm:text-sm text-center text-[#2D3028] ">
             {message}
           </p>
         )}
+
       </form>
     </div>
   );

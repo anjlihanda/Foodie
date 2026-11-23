@@ -153,24 +153,25 @@ function MyOrders() {
   );
 
   return (
-    <section className="min-h-screen bg-[#FAF8F2] py-8 px-4 pt-28">
+    <section className="min-h-screen bg-[#FAF8F2] pt-24 sm:pt-28 lg:pt-32 pb-10 sm:pb-14 px-3 sm:px-5 md:px-8 lg:px-10">
 
       {notification && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-md bg-green-600 text-white px-5 py-4 rounded-xl shadow-lg text-center font-semibold">
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-md bg-green-600 text-white px-4 sm:px-5 py-3 sm:py-4 rounded-xl shadow-lg text-center text-sm sm:text-base font-semibold">
           ✓ {notification}
         </div>
       )}
 
-      <div className="max-w-2xl mx-auto">
+      <div className="max-w-4xl mx-auto">
 
-        <div className="flex items-center justify-between mb-5 flex-wrap gap-3">
+        {/* PAGE HEADER */}
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-5 sm:mb-6">
 
           <div>
-            <h1 className="text-2xl font-bold text-[#2D3028]">
+            <h1 className="text-2xl sm:text-3xl font-bold text-[#2D3028]">
               My Orders
             </h1>
 
-            <p className="text-sm text-[#77766F] mt-1">
+            <p className="text-xs sm:text-sm text-[#77766F] mt-1">
               Track your current food orders.
             </p>
 
@@ -179,18 +180,18 @@ function MyOrders() {
             </p>
           </div>
 
-          <div className="flex gap-2">
+          <div className="grid grid-cols-2 sm:flex gap-2 w-full lg:w-auto">
 
             <button
               onClick={() => fetchOrders(true)}
-              className="border border-[#E3432E] text-[#E3432E] px-4 py-2 rounded-xl text-sm font-semibold hover:bg-[#E3432E] hover:text-white transition"
+              className="border border-[#E3432E] text-[#E3432E] px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold hover:bg-[#E3432E] hover:text-white transition"
             >
               Refresh
             </button>
 
             <Link
               to="/profile"
-              className="border border-[#E3432E] text-[#E3432E] px-4 py-2 rounded-xl text-sm font-semibold hover:bg-[#E3432E] hover:text-white transition"
+              className="border border-[#E3432E] text-[#E3432E] px-3 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-center hover:bg-[#E3432E] hover:text-white transition"
             >
               Back to Profile
             </Link>
@@ -200,21 +201,21 @@ function MyOrders() {
 
         {loading ? (
 
-          <div className="bg-white rounded-2xl border border-[#EAE5DA] p-8 text-center text-[#77766F]">
+          <div className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-6 sm:p-8 text-center text-sm sm:text-base text-[#77766F]">
             Loading orders...
           </div>
 
         ) : error ? (
 
-          <div className="bg-white rounded-2xl border border-[#EAE5DA] p-6 text-center">
+          <div className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-5 sm:p-6 text-center">
 
-            <p className="text-red-600 font-semibold">
+            <p className="text-red-600 text-sm sm:text-base font-semibold">
               {error}
             </p>
 
             <button
               onClick={() => fetchOrders(true)}
-              className="mt-4 bg-[#E3432E] text-white px-5 py-2 rounded-xl font-semibold"
+              className="mt-4 bg-[#E3432E] text-white px-5 py-2.5 rounded-xl text-sm font-semibold"
             >
               Try Again
             </button>
@@ -227,19 +228,19 @@ function MyOrders() {
 
             {currentOrders.length === 0 ? (
 
-              <div className="bg-white rounded-2xl border border-[#EAE5DA] p-6 text-center">
+              <div className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-5 sm:p-8 text-center">
 
-                <h2 className="text-xl font-bold text-[#2D3028]">
+                <h2 className="text-lg sm:text-xl font-bold text-[#2D3028]">
                   No Current Orders
                 </h2>
 
-                <p className="text-[#77766F] mt-2">
+                <p className="text-sm text-[#77766F] mt-2">
                   You don't have any active orders right now.
                 </p>
 
                 <Link
                   to="/#menu"
-                  className="inline-block mt-4 bg-[#E3432E] text-white px-5 py-2 rounded-xl font-semibold"
+                  className="inline-block mt-4 bg-[#E3432E] text-white px-5 py-2.5 rounded-xl text-sm font-semibold"
                 >
                   Explore Menu
                 </Link>
@@ -248,7 +249,7 @@ function MyOrders() {
 
             ) : (
 
-              <div className="space-y-4">
+              <div className="space-y-4 sm:space-y-5">
 
                 {currentOrders.map((order, index) => {
 
@@ -320,22 +321,23 @@ function MyOrders() {
 
                     <div
                       key={order._id}
-                      className="bg-white rounded-2xl border border-[#EAE5DA] p-4 shadow-sm"
+                      className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-3 sm:p-5 md:p-6 shadow-sm min-w-0"
                     >
 
-                      <div className="flex justify-between items-start gap-3">
+                      {/* ORDER HEADER */}
+                      <div className="flex flex-col min-[420px]:flex-row min-[420px]:justify-between min-[420px]:items-start gap-3">
 
-                        <div>
+                        <div className="min-w-0">
 
-                          <h2 className="text-lg font-bold text-[#2D3028]">
+                          <h2 className="text-base sm:text-lg font-bold text-[#2D3028]">
                             Current Order #{index + 1}
                           </h2>
 
-                          <p className="text-xs text-[#77766F] mt-1 break-all">
+                          <p className="text-[11px] sm:text-xs text-[#77766F] mt-1 break-all">
                             Order ID: {order._id}
                           </p>
 
-                          <p className="text-xs text-[#77766F] mt-1">
+                          <p className="text-[11px] sm:text-xs text-[#77766F] mt-1">
                             {order.createdAt
                               ? new Date(
                                   order.createdAt
@@ -346,7 +348,7 @@ function MyOrders() {
                         </div>
 
                         <span
-                          className={`px-3 py-1.5 rounded-full text-xs font-semibold ${getStatusColor(
+                          className={`self-start px-3 py-1.5 rounded-full text-xs font-semibold shrink-0 ${getStatusColor(
                             status
                           )}`}
                         >
@@ -356,14 +358,13 @@ function MyOrders() {
                       </div>
 
                       {/* ORDER TRACKING */}
+                      <div className="mt-4 mb-3 bg-[#FAF8F2] rounded-xl p-3 sm:p-4">
 
-                      <div className="mt-3 mb-3 bg-[#FAF8F2] rounded-xl p-3">
-
-                        <h3 className="font-bold text-sm text-[#2D3028] mb-3">
+                        <h3 className="font-bold text-sm sm:text-base text-[#2D3028] mb-3">
                           Order Tracking
                         </h3>
 
-                        <div className="space-y-2">
+                        <div className="space-y-3">
 
                           {trackingSteps.map((step, i) => {
 
@@ -377,11 +378,11 @@ function MyOrders() {
 
                               <div
                                 key={step}
-                                className="flex items-center gap-3"
+                                className="flex items-center gap-2 sm:gap-3"
                               >
 
                                 <div
-                                  className={`w-7 h-7 shrink-0 rounded-full flex items-center justify-center text-xs font-bold ${
+                                  className={`w-7 h-7 sm:w-8 sm:h-8 shrink-0 rounded-full flex items-center justify-center text-xs font-bold ${
                                     completed
                                       ? "bg-green-600 text-white"
                                       : "bg-gray-200 text-gray-500"
@@ -390,10 +391,10 @@ function MyOrders() {
                                   {completed ? "✓" : i + 1}
                                 </div>
 
-                                <div className="flex-1">
+                                <div className="flex-1 min-w-0">
 
                                   <p
-                                    className={`text-sm ${
+                                    className={`text-xs sm:text-sm ${
                                       current
                                         ? "font-bold text-[#E3432E]"
                                         : completed
@@ -405,7 +406,7 @@ function MyOrders() {
                                   </p>
 
                                   {current && (
-                                    <p className="text-xs text-[#77766F]">
+                                    <p className="text-[11px] sm:text-xs text-[#77766F] mt-0.5">
                                       Current Order Status
                                     </p>
                                   )}
@@ -413,7 +414,7 @@ function MyOrders() {
                                 </div>
 
                                 {current && (
-                                  <span className="text-xs font-semibold text-[#E3432E]">
+                                  <span className="text-[10px] sm:text-xs font-semibold text-[#E3432E] shrink-0">
                                     Current
                                   </span>
                                 )}
@@ -427,14 +428,13 @@ function MyOrders() {
                       </div>
 
                       {/* GOOGLE MAP */}
-
                       {mapUrl && (
 
-                        <div className="mt-3 mb-3">
+                        <div className="mt-4 mb-4">
 
-                          <div className="flex justify-between items-center mb-2">
+                          <div className="flex flex-wrap justify-between items-center gap-2 mb-2">
 
-                            <h3 className="font-bold text-sm text-[#2D3028]">
+                            <h3 className="font-bold text-sm sm:text-base text-[#2D3028]">
                               {showRoute
                                 ? "Restaurant to Your Location"
                                 : "Delivery Location"}
@@ -444,7 +444,7 @@ function MyOrders() {
                               href={directionsUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="text-xs font-semibold text-[#E3432E]"
+                              className="text-xs sm:text-sm font-semibold text-[#E3432E]"
                             >
                               Open Map
                             </a>
@@ -456,23 +456,23 @@ function MyOrders() {
                             src={mapUrl}
                             width="100%"
                             height="220"
-                            className="rounded-xl border border-[#EAE5DA]"
+                            className="h-44 sm:h-52 md:h-56 w-full rounded-xl border border-[#EAE5DA]"
                             loading="lazy"
                             referrerPolicy="no-referrer-when-downgrade"
                             allowFullScreen
                           />
 
-                          <div className="flex flex-wrap gap-4 mt-2 text-xs text-[#77766F]">
+                          <div className="flex flex-col gap-2 mt-3 text-xs text-[#77766F]">
 
                             {showRoute ? (
 
                               <>
-                                <span>
+                                <span className="break-words">
                                   📍 Restaurant:{" "}
                                   {restaurant.restaurantName || "Foodie"}
                                 </span>
 
-                                <span>
+                                <span className="break-words">
                                   📍 Customer: {address}
                                 </span>
 
@@ -496,28 +496,27 @@ function MyOrders() {
 
                       )}
 
-                      <hr className="my-3 border-[#EAE5DA]" />
+                      <hr className="my-4 border-[#EAE5DA]" />
 
                       {/* ORDERED ITEMS */}
-
-                      <h3 className="font-bold text-sm text-[#2D3028] mb-2">
+                      <h3 className="font-bold text-sm sm:text-base text-[#2D3028] mb-3">
                         Ordered Items
                       </h3>
 
-                      <div className="space-y-2">
+                      <div className="space-y-3">
 
                         {(order.items || []).map((item, i) => (
 
                           <div
                             key={item._id || i}
-                            className="flex justify-between items-center gap-3 text-sm text-[#2D3028]"
+                            className="flex justify-between items-start gap-3 text-xs sm:text-sm text-[#2D3028]"
                           >
 
-                            <span>
+                            <span className="min-w-0 break-words">
                               {item.foodName} × {item.quantity}
                             </span>
 
-                            <span className="font-semibold">
+                            <span className="font-semibold shrink-0">
                               ₹
                               {Number(item.price || 0) *
                                 Number(item.quantity || 0)}
@@ -529,19 +528,18 @@ function MyOrders() {
 
                       </div>
 
-                      <hr className="my-3 border-[#EAE5DA]" />
+                      <hr className="my-4 border-[#EAE5DA]" />
 
                       {/* DELIVERY ADDRESS AND TOTAL */}
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
-                      <div className="grid sm:grid-cols-2 gap-3">
-
-                        <div>
+                        <div className="min-w-0">
 
                           <p className="text-xs text-[#77766F]">
                             Delivery Address
                           </p>
 
-                          <p className="font-semibold text-sm text-[#2D3028] mt-1">
+                          <p className="font-semibold text-sm text-[#2D3028] mt-1 ">
                             {address || "No address available"}
                           </p>
 
@@ -553,7 +551,7 @@ function MyOrders() {
                             Total Amount
                           </p>
 
-                          <p className="text-xl font-bold text-[#E3432E] mt-1">
+                          <p className="text-lg sm:text-xl font-bold text-[#E3432E] mt-1">
                             ₹{getTotal(order)}
                           </p>
 
@@ -573,7 +571,7 @@ function MyOrders() {
 
             <Link
               to="/previous-orders"
-              className="block mt-5 w-full text-center bg-[#E3432E] text-white px-5 py-3 rounded-xl font-semibold hover:bg-[#c93624] transition"
+              className="block mt-5 w-full text-center bg-[#E3432E] text-white px-4 sm:px-5 py-3 rounded-xl text-sm sm:text-base font-semibold hover:bg-[#c93624] transition"
             >
               View Previous Orders
             </Link>

@@ -51,55 +51,58 @@ function OfferSlider() {
   const offer = offers[current];
 
   return (
-    <section className="w-full px-4 md:px-8 py-7">
+    <section className="w-full px-3 sm:px-5 md:px-8 lg:px-10 py-8 sm:py-10 overflow-hidden">
 
-      <div className="mb-5">
-        <h2 className="text-2xl md:text-3xl font-bold text-[#2D3028]">
+      <div className="mb-5 sm:mb-6">
+        <h2 className="text-2xl sm:text-3xl font-bold text-[#2D3028]">
           Special Offers
         </h2>
-        <p className="text-sm text-[#77766F] mt-1">
+
+        <p className="text-sm sm:text-base text-[#77766F] mt-1">
           Grab exciting discounts on your favourite food!
         </p>
       </div>
 
       <div
         key={offer._id}
-        className="relative w-full overflow-hidden rounded-3xl
-bg-[#E96B58] text-white shadow-lg
-p-7 md:p-12 flex items-center"
+        className="relative w-full min-w-0 overflow-hidden rounded-2xl sm:rounded-3xl
+        bg-[#E96B58] text-white shadow-lg
+        p-5 sm:p-7 md:p-10 lg:p-12 flex items-center"
       >
 
         <div className="relative z-10 w-full md:w-3/4">
 
-          <p className="text-sm font-bold uppercase tracking-[3px] text-white/90">
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-[2px] sm:tracking-[3px] text-white/90">
             Special Foodie Offer
           </p>
 
-          <h3 className="text-2xl md:text-4xl font-extrabold mt-4">
+          <h3 className="text-xl sm:text-2xl md:text-4xl font-extrabold mt-3 sm:mt-4 ">
             {offer.title}
           </h3>
 
-          <p className="text-5xl md:text-6xl font-black mt-4">
+          <p className="text-4xl sm:text-5xl md:text-6xl font-black mt-3 sm:mt-4">
             {offer.discountPercentage}% OFF
           </p>
 
-          <p className="text-sm md:text-base mt-4 text-white/95">
+          <p className="text-sm sm:text-base mt-3 sm:mt-4 text-white/95 leading-relaxed">
             {offer.description}
           </p>
 
-          <div className="flex flex-wrap items-center gap-5 mt-6">
+          <div className="flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-4 sm:gap-5 mt-5 sm:mt-6">
 
-            <div className="bg-white text-[#E3432E] rounded-xl px-6 py-3 shadow-md">
+            <div className="w-full sm:w-auto bg-white text-[#E3432E] rounded-xl px-5 sm:px-6 py-3 shadow-md">
               <p className="text-xs font-semibold">
                 USE COUPON CODE
               </p>
-              <p className="text-xl font-extrabold tracking-widest">
+
+              <p className="text-lg sm:text-xl font-extrabold tracking-widest break-all">
                 {offer.couponCode}
               </p>
             </div>
 
-            <div className="text-sm text-white/95">
+            <div className="text-xs sm:text-sm text-white/95 leading-relaxed">
               <p>Minimum Order: ₹{offer.minimumOrderAmount}</p>
+
               <p className="mt-1">
                 Valid Till: {new Date(offer.expiryDate).toLocaleDateString()}
               </p>
@@ -108,10 +111,7 @@ p-7 md:p-12 flex items-center"
           </div>
         </div>
 
-        <div className="absolute -right-12 -bottom-24 w-72 h-72
-          rounded-full  border-white/10" />
-
-        
+        <div className="absolute -right-16 -bottom-24 w-40 h-40 sm:w-56 sm:h-56 md:w-72 md:h-72 rounded-full border border-white/10 pointer-events-none" />
 
       </div>
 

@@ -169,45 +169,49 @@ function PreviousOrders() {
   };
 
   return (
-    <section className="min-h-screen bg-[#FAF8F2] py-8 px-4 pt-28">
-      <div className="max-w-2xl mx-auto">
-        <div className="flex justify-between items-center gap-3 flex-wrap mb-5">
+    <section className="min-h-screen bg-[#FAF8F2] pt-24 sm:pt-28 lg:pt-32 pb-10 sm:pb-14 px-3 sm:px-5 md:px-8 lg:px-10">
+      <div className="max-w-4xl mx-auto">
+
+        {/* PAGE HEADER */}
+        <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 mb-5 sm:mb-6">
           <div>
-            <h1 className="text-2xl font-bold text-[#2D3028]">
+            <h1 className="text-2xl sm:text-3xl font-bold text-[#2D3028]">
               Previous Orders
             </h1>
-            <p className="text-sm text-[#77766F] mt-1">
+            <p className="text-xs sm:text-sm text-[#77766F] mt-1">
               Your completed and past orders.
             </p>
           </div>
 
           <Link
             to="/my-orders"
-            className="border border-[#E3432E] text-[#E3432E] px-4 py-2 rounded-xl text-sm font-semibold hover:bg-[#E3432E] hover:text-white transition"
+            className="w-full sm:w-auto text-center border border-[#E3432E] text-[#E3432E] px-4 py-2.5 rounded-xl text-sm font-semibold hover:bg-[#E3432E] hover:text-white transition"
           >
             Back to My Orders
           </Link>
         </div>
 
         {loading ? (
-          <div className="bg-white rounded-xl p-6 text-center text-[#77766F]">
+          <div className="bg-white rounded-xl sm:rounded-2xl p-6 text-center text-sm sm:text-base text-[#77766F]">
             Loading previous orders...
           </div>
         ) : error ? (
-          <div className="bg-white rounded-xl p-6 text-center">
-            <p className="text-red-600 font-semibold">{error}</p>
+          <div className="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 text-center">
+            <p className="text-red-600 text-sm sm:text-base font-semibold">
+              {error}
+            </p>
             <button
               onClick={() => {
                 setLoading(true);
                 fetchOrders();
               }}
-              className="mt-3 bg-[#E3432E] text-white px-5 py-2 rounded-lg"
+              className="mt-3 bg-[#E3432E] text-white px-5 py-2.5 rounded-lg text-sm font-semibold"
             >
               Try Again
             </button>
           </div>
         ) : orders.length === 0 ? (
-          <div className="bg-white rounded-xl border border-[#EAE5DA] p-6 text-center">
+          <div className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-5 sm:p-6 text-center">
             <h2 className="font-bold text-lg text-[#2D3028]">
               No Previous Orders
             </h2>
@@ -216,7 +220,7 @@ function PreviousOrders() {
             </p>
           </div>
         ) : (
-          <div className="space-y-3">
+          <div className="space-y-4">
             {orders.map((order, index) => {
               const isDelivered =
                 (order.status || "").toLowerCase() === "delivered";
@@ -224,17 +228,18 @@ function PreviousOrders() {
               return (
                 <div
                   key={order._id}
-                  className="bg-white rounded-xl border border-[#EAE5DA] p-3 shadow-sm"
+                  className="bg-white rounded-xl sm:rounded-2xl border border-[#EAE5DA] p-3 sm:p-5 md:p-6 shadow-sm min-w-0"
                 >
-                  <div className="flex justify-between items-start gap-2">
-                    <div>
-                      <h2 className="font-bold text-[#2D3028]">
+                  {/* ORDER HEADER */}
+                  <div className="flex flex-col min-[420px]:flex-row min-[420px]:justify-between min-[420px]:items-start gap-3">
+                    <div className="min-w-0">
+                      <h2 className="font-bold text-base sm:text-lg text-[#2D3028]">
                         Order #{index + 1}
                       </h2>
-                      <p className="text-xs text-[#77766F] mt-1 break-all">
+                      <p className="text-[11px] sm:text-xs text-[#77766F] mt-1 break-all">
                         Order ID: {order._id}
                       </p>
-                      <p className="text-xs text-[#77766F] mt-1">
+                      <p className="text-[11px] sm:text-xs text-[#77766F] mt-1">
                         {order.createdAt
                           ? new Date(order.createdAt).toLocaleString()
                           : "Date unavailable"}
@@ -242,27 +247,28 @@ function PreviousOrders() {
                     </div>
 
                     <span
-                      className={`px-3 py-1 rounded-full text-xs font-semibold ${getStatusColor(order.status)}`}
+                      className={`self-start px-3 py-1.5 rounded-full text-xs font-semibold shrink-0 ${getStatusColor(order.status)}`}
                     >
                       {order.status}
                     </span>
                   </div>
 
-                  <hr className="my-3 border-[#EAE5DA]" />
+                  <hr className="my-3 sm:my-4 border-[#EAE5DA]" />
 
-                  <div className="space-y-2">
+                  {/* ORDER ITEMS AND RATINGS */}
+                  <div className="space-y-4">
                     {(order.items || []).map((item, i) => {
                       const foodId = item.foodId?._id || item.foodId;
                       const key = `${order._id}_${foodId || i}`;
                       const selected = ratingData[key] || {};
 
                       return (
-                        <div key={item._id || i}>
-                          <div className="flex justify-between gap-2 text-sm text-[#2D3028]">
-                            <span>
+                        <div key={item._id || i} className="min-w-0">
+                          <div className="flex justify-between items-start gap-3 text-xs sm:text-sm text-[#2D3028]">
+                            <span className="min-w-0 ">
                               {item.foodName} × {item.quantity}
                             </span>
-                            <span className="font-semibold">
+                            <span className="font-semibold shrink-0">
                               ₹
                               {Number(item.price || 0) *
                                 Number(item.quantity || 0)}
@@ -270,8 +276,8 @@ function PreviousOrders() {
                           </div>
 
                           {isDelivered && (
-                            <div className="mt-2 bg-[#FAF8F2] rounded-lg p-3">
-                              <h4 className="text-sm font-bold text-[#2D3028]">
+                            <div className="mt-3 bg-[#FAF8F2] rounded-lg sm:rounded-xl p-3 sm:p-4">
+                              <h4 className="text-sm sm:text-base font-bold text-[#2D3028] ">
                                 Rate {item.foodName}
                               </h4>
 
@@ -281,7 +287,7 @@ function PreviousOrders() {
                                 </p>
                               ) : (
                                 <>
-                                  <div className="flex gap-2 mt-2">
+                                  <div className="flex flex-wrap gap-2 mt-2">
                                     {[1, 2, 3, 4, 5].map((star) => (
                                       <button
                                         key={star}
@@ -289,7 +295,7 @@ function PreviousOrders() {
                                         onClick={() =>
                                           updateRating(key, "stars", star)
                                         }
-                                        className={`text-2xl ${
+                                        className={`text-2xl sm:text-3xl ${
                                           star <= (selected.stars || 0)
                                             ? "text-yellow-500"
                                             : "text-gray-300"
@@ -311,15 +317,15 @@ function PreviousOrders() {
                                     }
                                     maxLength={500}
                                     placeholder="Write your review (optional)"
-                                    className="w-full mt-2 p-2 rounded-lg border border-[#EAE5DA] text-sm outline-none focus:border-[#E3432E]"
-                                    rows="2"
+                                    className="w-full min-w-0 mt-3 p-2.5 sm:p-3 rounded-lg border border-[#EAE5DA] text-sm outline-none focus:border-[#E3432E]"
+                                    rows="3"
                                   />
 
                                   <button
                                     type="button"
                                     disabled={submitting[key]}
                                     onClick={() => submitReview(order, item)}
-                                    className="mt-2 bg-[#E3432E] text-white px-4 py-2 rounded-lg text-sm font-semibold disabled:opacity-50"
+                                    className="w-full sm:w-auto mt-3 bg-[#E3432E] text-white px-4 py-2.5 rounded-lg text-sm font-semibold disabled:opacity-50"
                                   >
                                     {submitting[key]
                                       ? "Submitting..."
@@ -329,7 +335,7 @@ function PreviousOrders() {
                               )}
 
                               {ratingMessages[key] && (
-                                <p className="text-sm mt-2 font-semibold text-green-700">
+                                <p className="text-xs sm:text-sm mt-2 font-semibold text-green-700 ">
                                   {ratingMessages[key]}
                                 </p>
                               )}
@@ -340,28 +346,31 @@ function PreviousOrders() {
                     })}
                   </div>
 
-                  <hr className="my-3 border-[#EAE5DA]" />
+                  <hr className="my-3 sm:my-4 border-[#EAE5DA]" />
 
-                  <div className="flex justify-between items-center gap-2">
-                    <div>
+                  {/* DELIVERY ADDRESS AND TOTAL */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="min-w-0">
                       <p className="text-xs text-[#77766F]">
                         Delivery Address
                       </p>
-                      <p className="text-sm font-semibold text-[#2D3028]">
+                      <p className="text-sm font-semibold text-[#2D3028] mt-1 ">
                         {order.deliveryAddress || "Not available"}
                       </p>
                     </div>
 
-                    <div className="text-right">
-                      <p className="text-xs text-[#77766F]">Total Amount</p>
-                      <p className="text-lg font-bold text-[#E3432E]">
+                    <div className="sm:text-right">
+                      <p className="text-xs text-[#77766F]">
+                        Total Amount
+                      </p>
+                      <p className="text-lg sm:text-xl font-bold text-[#E3432E] mt-1">
                         ₹{getTotal(order)}
                       </p>
                     </div>
                   </div>
 
                   {isDelivered && (
-                    <div className="mt-3 bg-blue-50 text-blue-700 rounded-lg p-2 text-xs text-center font-semibold">
+                    <div className="mt-3 bg-blue-50 text-blue-700 rounded-lg p-2.5 text-xs sm:text-sm text-center font-semibold">
                       Order Successfully Delivered!
                     </div>
                   )}
