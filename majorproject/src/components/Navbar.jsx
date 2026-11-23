@@ -51,7 +51,7 @@ function Navbar({ search, setSearch }) {
           </a>
 
           {/* DESKTOP NAVIGATION */}
-          <div className="hidden xl:flex items-center gap-5 text-sm font-medium text-[#2D3028]">
+          <div className="hidden lg:flex items-center gap-3 xl:gap-5 text-sm font-medium text-[#2D3028]">
 
             <a href="/#home" className={linkClass}>Home</a>
             <a href="/#about" className={linkClass}>About</a>
@@ -59,18 +59,18 @@ function Navbar({ search, setSearch }) {
             <a href="/#menu" className={linkClass}>Menu</a>
 
             {!isLoggedIn && (
-              <Link to="/login" className="bg-[#E3432E] text-white px-4 py-2 rounded-lg">
+              <Link to="/login" className="bg-[#E3432E] text-white px-3 py-2 rounded-lg">
                 Login
               </Link>
             )}
 
             {isRestaurantAdmin && (
-              <Link to="/restaurant-dashboard" className="bg-[#E3432E] text-white px-4 py-2 rounded-lg">
+              <Link to="/restaurant-dashboard" className="bg-[#E3432E] text-white px-3 py-2 rounded-lg whitespace-nowrap">
                 Dashboard
               </Link>
             )}
 
-            <Link to="/cart" className="relative text-[#713F2B]">
+            <Link to="/cart" className="relative text-[#713F2B] whitespace-nowrap">
               🛒 Cart
               {cartCount > 0 && (
                 <span className="absolute -top-3 -right-3 bg-[#E3432E] text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
@@ -80,33 +80,43 @@ function Navbar({ search, setSearch }) {
             </Link>
           </div>
 
-          {/* RIGHT SIDE */}
-          <div className="flex items-center gap-2 sm:gap-3">
+          {/* DESKTOP SEARCH */}
+          <div className="hidden lg:flex items-center bg-white border border-[#EAE5DA] rounded-full px-3 py-2 flex-1 ">
+            <span className="mr-2">⌕</span>
+            <input
+              type="text"
+              placeholder="Search food..."
+              value={search || ""}
+              onChange={(e) => setSearch?.(e.target.value)}
+              className="w-full min-w-0 outline-none text-sm bg-transparent"
+            />
+          </div>
 
-            {/* PROFILE */}
+          {/* RIGHT SIDE */}
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+
             {isLoggedIn && (
               <Link
                 to="/profile"
                 title="My Profile"
-                className="w-9 h-9 rounded-full bg-[#E3432E] text-white flex items-center justify-center font-bold shrink-0"
+                className="w-9 h-9 rounded-full bg-[#E3432E] text-white flex items-center justify-center font-bold"
               >
                 {profileName.charAt(0).toUpperCase()}
               </Link>
             )}
 
-            {/* DESKTOP LOGIN / LOGOUT */}
-            <div className="hidden xl:block">
+            <div className="hidden lg:block">
               {isLoggedIn ? (
                 <button
                   onClick={handleLogout}
-                  className="bg-[#E3432E] text-white px-4 py-2 rounded-full text-sm font-semibold"
+                  className="bg-[#E3432E] text-white px-3 py-2 rounded-full text-sm font-semibold"
                 >
                   Logout
                 </button>
               ) : (
                 <a
                   href="/#menu"
-                  className="bg-[#E3432E] text-white px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap"
+                  className="bg-[#E3432E] text-white px-3 py-2 rounded-full text-sm font-semibold whitespace-nowrap"
                 >
                   Order Now →
                 </a>
@@ -116,7 +126,7 @@ function Navbar({ search, setSearch }) {
             {/* HAMBURGER */}
             <button
               onClick={() => setMenuOpen(!menuOpen)}
-              className="xl:hidden text-2xl text-[#E3432E] px-2"
+              className="lg:hidden text-2xl text-[#E3432E] px-2"
               aria-label="Toggle menu"
               aria-expanded={menuOpen}
             >
@@ -126,11 +136,10 @@ function Navbar({ search, setSearch }) {
           </div>
         </div>
 
-        {/* SEARCH BAR */}
-        <div className="mt-3 xl:hidden">
+        {/* MOBILE SEARCH */}
+        <div className="mt-3 lg:hidden">
           <div className="flex items-center bg-white border border-[#EAE5DA] rounded-full px-4 py-2 w-full">
             <span className="text-[#77766F] mr-2">⌕</span>
-
             <input
               type="text"
               placeholder="Search burgers, pizza, momos..."
@@ -141,23 +150,9 @@ function Navbar({ search, setSearch }) {
           </div>
         </div>
 
-        {/* DESKTOP SEARCH */}
-        <div className="hidden xl:flex absolute right-6 top-1/2 -translate-y-1/2">
-          <div className="flex items-center bg-white border border-[#EAE5DA] rounded-full px-3 py-2">
-            <span className="mr-2">⌕</span>
-            <input
-              type="text"
-              placeholder="Search food..."
-              value={search || ""}
-              onChange={(e) => setSearch?.(e.target.value)}
-              className="w-28 outline-none text-sm bg-transparent"
-            />
-          </div>
-        </div>
-
-        {/* MOBILE AND TABLET MENU */}
+        {/* MOBILE MENU */}
         {menuOpen && (
-          <div className="xl:hidden mt-4 pt-4 pb-3 border-t border-[#EAE5DA] flex flex-col gap-4 text-sm font-medium text-[#2D3028]">
+          <div className="lg:hidden mt-4 pt-4 pb-3 border-t border-[#EAE5DA] flex flex-col gap-4 text-sm font-medium text-[#2D3028]">
 
             <a href="/#home" onClick={closeMenu}>Home</a>
             <a href="/#about" onClick={closeMenu}>About</a>
