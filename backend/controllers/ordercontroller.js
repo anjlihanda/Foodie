@@ -32,7 +32,6 @@ const placeOrder = async (req, res) => {
       });
     }
 
-    // Validate customer GPS coordinates if provided
     let savedLocation = {
       latitude: null,
       longitude: null,
@@ -237,11 +236,25 @@ const getMyOrders = async (req, res) => {
 // GET RESTAURANT ADMIN'S ORDERS
 const getAllOrders = async (req, res) => {
   try {
+    console.log("Logged-in Admin ID:", req.user._id.toString());
+
+    const recentOrders = await Order.find()
+      .sort({ createdAt: -1 })
+      .limit(5)
+      .select("restaurant createdAt");
+
+    console.log(
+      "Recent Order Restaurant IDs:",
+      recentOrders.map((order) => order.restaurant.toString())
+    );
+
     const orders = await Order.find({
       restaurant: req.user._id,
     })
       .populate("customer", "name email phone")
       .sort({ createdAt: -1 });
+
+    console.log("Orders found for admin:", orders.length);
 
     return res.status(200).json(orders);
 
