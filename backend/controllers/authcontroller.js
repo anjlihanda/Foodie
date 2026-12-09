@@ -1,3 +1,4 @@
+
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const User = require("../models/user");
@@ -7,6 +8,7 @@ const generateToken = (user) => {
     {
       id: user._id.toString(),
       role: user.role,
+      tokenVersion: user.tokenVersion || 0,
     },
     process.env.JWT_SECRET,
     {
@@ -60,6 +62,7 @@ const registerUser = async (req, res) => {
       phone: phone.trim(),
       password: hashedPassword,
       role: "customer",
+      tokenVersion: 0,
     });
 
     const token = generateToken(user);
